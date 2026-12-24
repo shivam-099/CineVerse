@@ -5,10 +5,10 @@ import User from "./User"
 const Sidebar = () => {
   return (
     <div className="w-full h-screen bg-[#1a1a1a] flex flex-col justify-between">
-      <div className="">
-        <header className="text-white py-10 flex items-center justify-center space-x-2 text-2xl font-bold font-serif">
-          <RiMovieAiLine className=""  />
-          <span>CineVerse</span>
+      <div className="w-full">
+        <header className="flex text-white py-10 items-center justify-center space-x-2 text-3xl font-bold font-serif">
+          <RiMovieAiLine className="text-rose-500"  />
+          <span>Cine<span className="text-rose-500">Verse</span></span>
         </header>
         <NavBar />
       </div>
