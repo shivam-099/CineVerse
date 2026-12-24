@@ -37,9 +37,13 @@ const MovieCarousel = () => {
                 }}>
                 { movies.map((movie, index) => (
                     <SwiperSlide key={index}>
-                        <div className="h-72 w-full bg-cover bg-center rounded-lg flex items-end justify-center py-5" 
-                        style={{ backgroundImage: `url(${movie.image})` }}>
-                            <h2 className="text-4xl font-serif font-bold">{movie.title}</h2>
+                        <div className="group relative h-72 w-full overflow-hidden rounded-xl bg-cover bg-center cursor-pointer" style={{ backgroundImage: `url(${movie.image})` }}>
+                            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+                            <div className="absolute bottom-0 w-full p-5 text-center">
+                                <p className="text-rose-400 text-xs uppercase tracking-[3px] mb-2">Featured</p>
+                                <h2 className="text-white text-2xl md:text-3xl font-serif font-bold drop-shadow-lg">{movie.title}</h2>
+                                <button className="mt-3 px-5 py-1.5 rounded-full border border-white/50 text-white text-sm hover:bg-rose-500 hover:border-rose-500 transition">Explore Now</button>
+                            </div>
                         </div>
                     </SwiperSlide>
                 ))}
