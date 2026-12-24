@@ -3,8 +3,8 @@ import Nav from "./UI/Nav"
 
 const NavBar = () => {
   return (
-    <div className="px-5 flex flex-col space-y-16 py-2 text-md">
-      <p className="text-gray-500 text-xs font-semibold uppercase tracking-widest px-3 mb-5">Menu</p>
+    <div className="px-5 flex flex-col space-y-16 text-md">
+      <p className="text-gray-500 text-xs font-semibold uppercase tracking-widest px-3 mb-3">Menu</p>
       <div className="flex flex-col gap-5">
         <Nav name="Dashboard" link="/" icon={<RiHome5Line />}  />
         <Nav name="Play List" link="play" icon={<RiPlayListLine />}  />
