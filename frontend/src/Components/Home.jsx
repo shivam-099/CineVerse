@@ -2,6 +2,7 @@ import Sidebar from './Sidebar'
 import Header from './Header'
 import MovieSwiper from './UI/MovieSwiper'
 import MovieCarousel from './UI/MovieCarousel'
+import Footer from './Footer'
 
 const Home = () => {
   return (
@@ -16,6 +17,9 @@ const Home = () => {
         <MovieSwiper />
         <MovieSwiper />
         <MovieSwiper />
+
+
+        <Footer />
         </div>
     </div>
   )
