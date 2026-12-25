@@ -4,6 +4,7 @@ import Home from "./Components/Home"
 import ToPlay from "./Components/ToPlay"
 
 const App = () => {
+
   return (
     <div>
       <Routes>
