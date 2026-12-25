@@ -2,7 +2,7 @@ import { useState } from "react"
 import { IoIosArrowBack } from "react-icons/io"
 import { Link } from "react-router"
 
-const AddNew = () => {
+const AddNew = ({onSave}) => {
 
     const [title, setTitle] = useState("");
     const [director, setDirector] = useState("");
@@ -11,7 +11,7 @@ const AddNew = () => {
     const [release_year, setRelease_year] = useState("");
     const [language, setLanguage] = useState("");
     const [studio, setStudio] = useState("");
-    const [type, setType] = useState("");
+    // const [type, setType] = useState("");
     const [rating, setRating] = useState("");
     const [description, setDescription] = useState("");
     const [cast, setCast] = useState("");
@@ -26,7 +26,7 @@ const AddNew = () => {
         setRelease_year("");
         setLanguage("");
         setStudio("");
-        setType("");
+        // setType("");
         setRating("");
         setDescription("");
         setCast("");
@@ -35,8 +35,8 @@ const AddNew = () => {
 
     const saveMovie = () => {
         try {
-            onSave(title, director, duration, genre, release_year, language, studio, type, rating, description, cast, poster);
-            alert("save done");
+            onSave(title, director, duration, genre, release_year, language, studio,  rating, description, cast, poster);
+            alert("save done.");
             clearForm();
         }
         catch(err) {
@@ -76,7 +76,7 @@ const AddNew = () => {
                 </div>
                 <div className="flex justify-between item-center">
                     <label className="text-xl " htmlFor="">Poster :</label>
-                    <input id="image" className="cursor-pointer border w-[70%] px-4 py-2.5 rounded border border-gray-700/50 " onChange={(e) => setImage(e.target.files[0])} type="file" accept="image/*" />
+                    <input id="poster" className="cursor-pointer border w-[70%] px-4 py-2.5 rounded border border-gray-700/50 " onChange={(e) => setPoster(e.target.files[0])} type="file" accept="image/*" />
                 </div>
                 <div className="flex justify-between item-center">
                     <label className="text-xl " htmlFor="">Language :</label>
@@ -84,13 +84,13 @@ const AddNew = () => {
                 </div>
                 <div className="flex justify-between item-center">
                     <label className="text-xl " htmlFor="">Type :</label>
-                    <input onChange={(e) => setType(e.target.value)} value={type} className="border w-[70%] px-4 py-2.5 rounded border border-gray-700/50" type="text" name="type" id="type" />
+                    {/* <input onChange={(e) => setType(e.target.value)} value={type} className="border w-[70%] px-4 py-2.5 rounded border border-gray-700/50" type="text" name="type" id="type" /> */}
                 </div>
             </div>
             <div className="flex-1 flex flex-col gap-7">
                 <div className="flex justify-between item-center">
                     <label className="text-xl " htmlFor="">Rating :</label>
-                    <input onChange={(e) => setRating(e.target.value)} value={rating} className="border w-[70%] px-4 py-2.5 rounded border border-gray-700/50" type="text" name="rating" id="rating" />
+                    <input onChange={(e) => setRating(e.target.value)} value={rating} className="border w-[70%] px-4 py-2.5 rounded border border-gray-700/50" type="number" name="rating" id="rating" />
                 </div>
                 <div className="flex justify-between item-center">
                     <label className="text-xl " htmlFor="">Release Year :</label>

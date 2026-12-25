@@ -6,7 +6,7 @@ class Movie (models.Model):
     director = models.CharField(max_length=200)
     genre = models.CharField(max_length=200)
     release_year = models.IntegerField()
-    duration = models.CharField(max_length=10)
+    duration = models.CharField(max_length=100)
     rating = models.FloatField(default=0)
     description = models.TextField()
     poster = models.ImageField(upload_to='movies/', blank=True, null=True)
@@ -17,7 +17,7 @@ class Movie (models.Model):
         ('movie', 'Movie'),
         ('tv_show', 'TV Show'),
     ]
-    type = models.CharField(max_length=100, choices=TYPE_CHOICES, default= "movie")
+    type = models.CharField(max_length=100, blank=True, null=True, choices=TYPE_CHOICES, default= "movie")
     
 
     def __str__(self):
