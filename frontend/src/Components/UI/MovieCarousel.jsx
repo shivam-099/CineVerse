@@ -41,7 +41,7 @@ const MovieCarousel = () => {
                             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
                             <div className="absolute bottom-0 w-full p-5 text-center">
                                 <p className="text-rose-400 text-xs uppercase tracking-[3px] mb-2">Featured</p>
-                                <h2 className="text-white text-2xl md:text-3xl font-serif font-bold drop-shadow-lg">{movie.title}</h2>
+                                <h2 className="text-white text-3xl md:text-5xl font-serif font-bold drop-shadow-lg">{movie.title}</h2>
                                 <button className="mt-3 px-5 py-1.5 rounded-full border border-white/50 text-white text-sm hover:bg-rose-500 hover:border-rose-500 transition">Explore Now</button>
                             </div>
                         </div>
