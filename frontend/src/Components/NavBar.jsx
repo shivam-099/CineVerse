@@ -1,5 +1,6 @@
 import { RiCompass3Line, RiFilmLine, RiHome5Line, RiLogoutBoxLine, RiPlayListLine, RiSettings4Line, RiTvLine } from "react-icons/ri"
 import Nav from "./UI/Nav"
+import { MdOutlineAddCircleOutline } from "react-icons/md"
 
 const NavBar = () => {
   return (
@@ -14,7 +15,7 @@ const NavBar = () => {
       </div>
       <div className="flex flex-col gap-5">
         <Nav name="Settings" icon={<RiSettings4Line />}  />
-        <Nav name="Logout" link="login" icon={<RiLogoutBoxLine />}  />
+        <Nav name="Add New" link="new" icon={<MdOutlineAddCircleOutline />}  />
       </div>
     </div>
   )
